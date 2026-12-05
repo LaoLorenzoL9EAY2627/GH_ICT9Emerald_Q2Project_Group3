@@ -2,3 +2,6 @@
 
 Navbars Done
 Pages Done
+
+Index done
+Footer Created
