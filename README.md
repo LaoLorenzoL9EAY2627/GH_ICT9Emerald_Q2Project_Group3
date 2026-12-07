@@ -8,3 +8,5 @@ Footer Created
 
 Added Tab Icon, made the header fixed, and changed the footer color
 -Dec 6, 2026 | 7:57
+
+About page mid-fidelity, pls fill it out - Dec 7, 2026 | 10:02 AM
