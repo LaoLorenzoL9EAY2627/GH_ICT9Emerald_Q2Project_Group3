@@ -146,3 +146,23 @@ h5 {
 .button[type="submit"] {
     min-width: 200px;
 }
+
+.ContactBg {
+  background-image: 
+  linear-gradient(rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.90)),
+  url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc6hFISNICyjH_lZEW69ewPONzAuGG7zrPpKQlotVXk8hFQ-awK-pOhi8&s=10");
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.EnrollBg {
+  background-image: 
+  linear-gradient(rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.90)),
+  url("https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/51bf9a1b-c4fc-42b1-abe6-945af52780da/OBMC+MONTESSORI+AN+1+-+AY+2026+FA.jpg");
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
