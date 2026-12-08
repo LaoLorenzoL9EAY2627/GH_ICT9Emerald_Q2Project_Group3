@@ -89,3 +89,46 @@ h5 {
 
 
 }
+
+.heroc {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    background-image: url(https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/308f6785-a4ae-4970-a7ef-8a3236344bff/JAR_2646a.jpg);
+}
+
+.Hero3 {
+    aspect-ratio: 16 / 10;
+}
+
+.herotx {
+    aspect-ratio: 16 / 10;
+}
+
+.Cpill {
+  background-color: #FCFBF4 !important;
+}
+
+.Crs {
+  object-fit: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 160px;
+  border-radius: 5px;
+  aspect-ratio: 13 / 16;
+
+}
+
+.Courses {
+
+  background-image: 
+  linear-gradient(rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.90)),
+  url("https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/48d1c8ef-6412-4b7b-81fe-a50d7f1189d6/Casa+-+Admission+Requirements");
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 100px;
+}
