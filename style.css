@@ -132,3 +132,17 @@ h5 {
   background-repeat: no-repeat;
   padding: 100px;
 }
+
+.form-control,
+.form-select {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.textarea {
+    min-height: 90px;
+}
+
+.button[type="submit"] {
+    min-width: 200px;
+}
